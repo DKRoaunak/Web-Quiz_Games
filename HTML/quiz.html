@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Game</title>
+    <link rel="stylesheet" href="/CSS/quiz_section.css">
+
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="screen active" id="start-screen">
+            <h1>Quiz Time!</h1>
+            <p>Test your knowlenge with these fun questions.</p>
+            <button id="start-btn">Start Quiz</button>
+        </div>
+
+        <div class="screen" id="quiz-screen">
+            <div class="quiz-header">
+                <h2 id="question-text">Questions</h2>
+                <div class="quiz-info">
+                    <p>
+                        Question <span id="current-question"></span> of <span id="total-question"></span>
+                    </p>
+                    <p>
+                        Score : <span id="score"></span>
+                    </p>
+                </div>
+                <div id="answer-container" class="answer-container">
+                    <!-- All Answers are appier Here -->
+                </div>
+
+                <div class="progress-bar">
+                    <div id="progress" class="progress"></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="result-screen" class="screen">
+            <h1>Quiz Results</h1>
+            <div class="result-info">
+                <p>Your Scord <span id="final-score"></span> out of <span id="max-score"></span></p>
+                <div id="result-message">Good Job !</div>
+            </div>
+
+            <button id="restart-btn">Restart Quiz</button>
+        </div>
+    </div>
+
+    <script src="/Javascript/API.js" />
+    <script src="/Javascript/quiz_section.js" />
+</body>
+
+</html>
