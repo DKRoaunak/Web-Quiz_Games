@@ -65,10 +65,8 @@ let currectQuesitonIndex = 0;
 let score = 0;
 let answerDisabled = false;
 
-
 totalQuestionSpan.textContent = quizQuestionsArray.length;
 maxScoreSpan.textContent = quizQuestionsArray.length;
-
 
 // Event Listener
 
@@ -95,7 +93,6 @@ function showQuestion() {
     const progressPercent = (currectQuesitonIndex / quizQuestionsArray.length) * 100;
     progressBar.style.width = progressPercent + "%";
     questionText.textContent = currentQuestion.question;
-    // todo: explain this in a second
     answerContainer.innerHTML = "";
     currentQuestion.answers.forEach(answer => {
         const button = document.createElement("button");
@@ -113,8 +110,6 @@ function selectAnswer(event) {
     answerDisabled = true;
     const selectedButton = event.target;
     const isCorrect = selectedButton.dataset.correct === "true";
-
-    // todo: explain this in a sec
     Array.from(answerContainer.children).forEach(button => {
         if (button.dataset.correct === "true") {
             button.classList.add("correct");

@@ -35,6 +35,13 @@ body {
     display: block;
 }
 
+#selection-section h1 {
+    color: #e86a33;
+    margin-bottom: 20px;
+    font-size: 2.5rem;
+}
+
+
 #start-screen h1 {
     color: #e86a33;
     margin-bottom: 20px;
@@ -66,7 +73,6 @@ body {
     color: #666;
     padding: 20px;
 }
-
 
 .quiz-header {
 
