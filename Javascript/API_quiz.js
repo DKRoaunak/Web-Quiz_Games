@@ -14,6 +14,8 @@ const maxScoreSpan = document.getElementById("max-score");
 const resultMessage = document.getElementById("result-message");
 const restartButtton = document.getElementById("restart-btn");
 const questionText = document.getElementById("question-text");
+const quiz_time_h1 = document.getElementById("quiz-time-h1");
+const quiz_line = document.getElementById("quiz-line");
 
 const difficulty = "easy";
 const category = "9";
@@ -25,8 +27,6 @@ let currectQuesitonIndex = 0;
 let score = 0;
 let answerDisabled = false;
 let quizQuestionArray = [];
-
-// Event Listener
 
 startButton.addEventListener("click", startQuiz);
 restartButtton.addEventListener("click", restartQuiz);
@@ -47,6 +47,7 @@ function startQuiz() {
     apiCalling().then(data => {
 
         console.log("Quiz Started !");
+        quiz_line.style.display = "block";
         currectQuesitonIndex = 0;
         score = 0;
 
@@ -58,6 +59,10 @@ function startQuiz() {
 
     }).catch(err => {
         console.log(err);
+        quiz_time_h1.innerHTML = "Some Error Occured !";
+        startButton.disabled = "false";
+        startButton.innerText = "Try Again"
+        quiz_line.style.display = "none";
     });
 }
 
